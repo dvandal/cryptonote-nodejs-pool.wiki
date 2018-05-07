@@ -1,7 +1,7 @@
 List of cryptonote (cryptonight) coins with their current algorithm, cryptonight variant and the daemon source URL:
 
 | Coin Name     | Algorithm         | Variant         | Daemon Source Code |
-| ------------- | ----------------- | --------------- | ------------------ |
+|---------------|-------------------|-----------------| ------------------ |
 | Aeon          | cryptonight_light | 1 (Aeon v7)     | https://github.com/aeonix/aeon |
 | BBS Coin      | cryptonight       | 1 (Monero v7)   | https://github.com/bbscoin/bbscoin |
 | Croat         | cryptonight       | 1 (Monero V7)   | https://github.com/croatproject/Croat |
