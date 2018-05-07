@@ -1,4 +1,4 @@
-List of cryptonote (cryptonight) coins with their current algorithm, cryptonight variant and daemon URL:
+List of cryptonote (cryptonight) coins with their current cryptonight algorithm and variant.
 
 | Coin Name     | Algorithm         | Variant         | |
 |---------------|-------------------|-----------------| ------------------ |
