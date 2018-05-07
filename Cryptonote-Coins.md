@@ -4,7 +4,7 @@ List of cryptonote (cryptonight) coins with their current cryptonight algorithm 
 |---------------|-------------------|-----------------| ------------------ |
 | Aeon          | cryptonight_light | 1 (Aeon v7)     | [Daemon](https://github.com/aeonix/aeon) |
 | BBS Coin      | cryptonight       | 1 (Monero v7)   | [Daemon](https://github.com/bbscoin/bbscoin) |
-| ByteCoin      | cryptonight       | 0 (Original)    | https://github.com/amjuarez/bytecoin |
+| ByteCoin      | cryptonight       | 0 (Original)    | [Daemon](https://github.com/amjuarez/bytecoin) |
 | Croat         | cryptonight       | 1 (Monero V7)   | [Daemon](https://github.com/croatproject/Croat) |
 | Dero          | cryptonight       | 1 (Monero V7)   | [Daemon](https://github.com/deroproject/dero) |
 | EDollar       | cryptonight       | 1 (Monero V7)   | [Daemon](https://github.com/edollar-project/edollar) |
