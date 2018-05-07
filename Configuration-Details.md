@@ -286,3 +286,20 @@ For each parameters group you can set the following parameters:
 | updateInterval | How often to get current value. |
 | stepInterval | Chart step interval calculated as average of all updated values. |
 | maximumPeriod | Chart maximum periods (chart points number = maximumPeriod / stepInterval = 48). |
+
+### Front-End settings
+
+Edit the variables in the `website/config.js` file to use your pool's specific configuration.
+
+| Variable Name | Details |
+| ------------- | ------- |
+| api | Must point to the API setup in your config.json file. |
+| poolHost | Pool server host to instruct your miners to point to. |
+| email | Contact email address for support. |
+| telegram | The pool Telegram URL. |
+| discord | The pool Discord URL. |
+| marketCurrencies | The market currencies. |
+| blockchainExplorer | The URL to get details for a block hash. |
+| transactionExplorer | The URL to get details for a transaction hash. |
+| themeCss | Any custom CSS theme for pool frontend. |
+| defaultLang | The default pool interface language. |
