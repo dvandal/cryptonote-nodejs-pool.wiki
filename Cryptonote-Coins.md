@@ -2,14 +2,14 @@ List of cryptonote (cryptonight) coins with their current cryptonight algorithm 
 
 | Coin Name     | Algorithm         | Variant         | |
 |---------------|-------------------|-----------------| ------------------ |
-| [Aeon](http://www.aeon.cash/) | cryptonight_light | 1 (Aeon v7) | [Daemon](https://github.com/aeonix/aeon) |
+| [Aeon](https://www.aeon.cash/) | cryptonight_light | 1 (Aeon v7) | [Daemon](https://github.com/aeonix/aeon) |
 | [BBS Coin](https://bbscoin.xyz/index.html) | cryptonight | 1 (Monero v7) | [Daemon](https://github.com/bbscoin/bbscoin) |
 | [ByteCoin](https://bytecoin.org/) | cryptonight | 0 (Original) | [Daemon](https://github.com/bcndev/bytecoin) |
 | [Croat](https://croat.cat/) | cryptonight | 1 (Monero V7) | [Daemon](https://github.com/croatproject/Croat) |
 | [Dero](https://dero.io/) | cryptonight | 1 (Monero V7) | [Daemon](https://github.com/deroproject/dero) |
 | [EDollar](https://edollar.cash/) | cryptonight | 1 (Monero V7) | [Daemon](https://github.com/edollar-project/edollar) |
 | [Electroneum](https://electroneum.com/) | cryptonight | 1 (Monero V7) | [Daemon](https://github.com/electroneum/electroneum) |
-| [Graft](http://graft.network/) | cryptonight | 1 (Monero V7) | [Daemon](https://github.com/graft-project/GraftNetwork) |
+| [Graft](https://graft.network/) | cryptonight | 1 (Monero V7) | [Daemon](https://github.com/graft-project/GraftNetwork) |
 | [Haven](https://havenprotocol.com/) | cryptonight_heavy | None | [Daemon](https://github.com/havenprotocol/haven) |
 | [Intense](https://intensecoin.com/) | cryptonight | 1 (Monero V7) | [Daemon](https://github.com/valiant1x/intensecoin) |
 | [IPBC](https://ipbc.io/) | cryptonight_light | 2 (IPBC) | [Daemon](https://github.com/ipbc-dev/ipbc) |
