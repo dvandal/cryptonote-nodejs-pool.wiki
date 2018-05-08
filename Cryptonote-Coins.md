@@ -21,6 +21,7 @@ List of cryptonote (Cryptonight) coins with their current Cryptonight algorithm 
 | [Loki](https://loki.network/) | LOK | Cryptonight | 1 (Monero v7) | [Daemon](https://github.com/loki-project/loki) |
 | [Masari](https://getmasari.org/) | MSR | Cryptonight | 1 (Monero v7) | [Daemon](https://github.com/masari-project/masari) |
 | [Monero](https://monero.org/) | XMR | Cryptonight  | 1 (Monero v7) | [Daemon](https://github.com/monero-project/monero) |
+| [QwertyCoin](https://qwertycoin.org/) | QWC | Cryptonight | 0 (Original) | [Daemon](https://github.com/qwertycoin-org/qwertycoin) |
 | [Stellite](https://stellite.cash/) | XTL | Cryptonight       | 3 (Stellite v7) | [Daemon](https://github.com/stellitecoin/Stellite) |
 | [Sumokoin](https://www.sumokoin.org) | SUMO | Cryptonight Heavy | None | [Daemon](https://github.com/sumoprojects/sumokoin) |
 | [Superior Coin](https://superiorcoins.info/) | SUP | Cryptonight | 1 (Monero v7) | [Daemon](https://github.com/TheSuperiorCoin/TheSuperiorCoin) |
