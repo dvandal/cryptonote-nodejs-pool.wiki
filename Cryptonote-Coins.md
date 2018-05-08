@@ -1,15 +1,16 @@
 List of cryptonote (Cryptonight) coins with their current Cryptonight algorithm and variant.
 
-| Coin Name     | Coin Unit | Algorithm         | Variant         | |
+| Coin Name     | Coin Unit | Algorithm         | Variant         |                    |
 |---------------|-----------|-------------------|-----------------| ------------------ |
-| [Aeon](https://www.aeon.cash/) | AEON | Cryptonight Light| 1 (Aeon v7) | [Daemon](https://github.com/aeonix/aeon) |
+| [Aeon](https://www.aeon.cash/) | AEON | Cryptonight Light| 1 (Aeon v7) | [Daemon](https://github.com/aeonix/aeon) | 
 | [BBS Coin](https://bbscoin.xyz/index.html) | BBS |Cryptonight | 1 (Monero v7) | [Daemon](https://github.com/bbscoin/bbscoin) |
 | [ByteCoin](https://bytecoin.org/) | BCN | Cryptonight | 0 (Original) | [Daemon](https://github.com/bcndev/bytecoin) |
 | [Croat](https://croat.cat/) | CROAT | Cryptonight | 1 (Monero V7) | [Daemon](https://github.com/croatproject/Croat) |
 | [Dero](https://dero.io/) | DERO | Cryptonight | 1 (Monero V7) | [Daemon](https://github.com/deroproject/dero) |
 | [EDollar](https://edollar.cash/) | EDL | Cryptonight | 1 (Monero V7) | [Daemon](https://github.com/edollar-project/edollar) |
 | [Electroneum](https://electroneum.com/) | ETN | Cryptonight | 1 (Monero V7) | [Daemon](https://github.com/electroneum/electroneum) |
-| [Graft](https://graft.network/) | GRAFT | Cryptonight | 1 (Monero V7) | [Daemon](https://github.com/graft-project/GraftNetwork) |
+| [Fonero](https://fonero.org/) | FNO | Cryptonight | 1 (Monero V7) | [Daemon](https://github.com/fonero-project/fonero) |
+| [Graft](https://graft.network/) | GRFT | Cryptonight | 1 (Monero V7) | [Daemon](https://github.com/graft-project/GraftNetwork) |
 | [Haven](https://havenprotocol.com/) | XHV | Cryptonight Heavy | None | [Daemon](https://github.com/havenprotocol/haven) |
 | [Intense](https://intensecoin.com/) | ITNS | Cryptonight | 1 (Monero V7) | [Daemon](https://github.com/valiant1x/intensecoin) |
 | [IPBC](https://ipbc.io/) | IPBC | Cryptonight Light| 2 (IPBC) | [Daemon](https://github.com/ipbc-dev/ipbc) |
