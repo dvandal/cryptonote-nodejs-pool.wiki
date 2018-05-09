@@ -17,7 +17,7 @@ List of cryptonote (Cryptonight) coins with their current Cryptonight algorithm 
 | [IPBC](https://ipbc.io/) | IPBC | Cryptonight Light| 2 (IPBC) | [Daemon](https://github.com/ipbc-dev/ipbc) |
 | [IntuCoin](http://intucoin.com/) | INTU | Cryptonight | 0 (Original) | [Daemon](https://github.com/intucoin/INTUcoin) |
 | [Iridium](http://ird.cash/) | IRD | Cryptonight Light | 1 (Aeon v7) | [Daemon](https://github.com/iridiumdev/iridium) |
-| [ItaloCoin](https://www.italocoin.com/) | ITA | Cryptonight | 1 (Monero V7) | [Daemon](https://github.com/italocoin-project/italocoin-core) |
+| [ItaloCoin](https://www.italocoin.com/) | ITA | Cryptonight Heavy | None | [Daemon](https://github.com/italocoin-project/italocoin-core) |
 | [Karbo](https://karbo.io/) | KRB | Cryptonight | 1 (Monero v7) | [Daemon](https://github.com/seredat/karbowanec) |
 | [Loki](https://loki.network/) | LOK | Cryptonight | 1 (Monero v7) | [Daemon](https://github.com/loki-project/loki) |
 | [Masari](https://getmasari.org/) | MSR | Cryptonight | 1 (Monero v7) | [Daemon](https://github.com/masari-project/masari) |
