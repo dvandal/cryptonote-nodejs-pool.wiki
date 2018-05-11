@@ -4,9 +4,11 @@ Copy the `config_examples/COIN.json` file of your choice to `config.json` then o
 
 | Parameter | Details |
 | --------- | ------- |
+| poolHost | Pool host displayed in notifications and front-end |
 | coin | Used for storage in redis so multiple coins can share the same redis instance. |
 | symbol | Used for front-end display. |
 | coinUnits | Minimum units in a single coin, see COIN constant in DAEMON_CODE/src/cryptonote_config.h |
+| coinDecimalPlaces | Number of coin decimals places for notifications and front-end. |
 | coinDifficultyTarget | Coin network time to mine one block, see DIFFICULTY_TARGET constant in DAEMON_CODE/src/cryptonote_config.h |
 | cnAlgorithm | Set Cryptonight algorithm. Supported values: cryptonight (default). cryptonight_light and cryptonight_heavy |
 | cnVariant | Set Cryptonight algorithm variant. Supported variants for "cryptonight": 0 (Original), 1 (Monero v7), 3 (Stellite). Supported variants for "cryptonight_light": 0 (Original), 1 (Aeon v7), 2 (IPBC). |
@@ -179,8 +181,6 @@ AJAX API used for front-end website
 
 | Parameter | Details |
 | --------- | ------- |
-| notifications.poolHost | The pool host displayed in notifications. |
-| notifications.coinDecimals | The number of coin decimals when displaying amounts. |
 | notifications.emailTemplate | The email notifications template. |
 | notifications.emailSubject.emailAdded | The email subject when email address has been registered to receive notifications. |
 | notifications.emailSubject.workerConnected | The email subject when worker is connected. |
