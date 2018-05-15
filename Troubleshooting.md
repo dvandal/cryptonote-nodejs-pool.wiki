@@ -11,3 +11,9 @@ This error is generally due to a bad cryptonight algorithm configuration.
 ### Error: Last response:{"bytesParsed" :0,"code" :"HPE_INVALID_CONSTANT" }
 
 This error is generally due to pool daemon connecting to the wrong port for wallet RPC daemon. Please check your configuration.
+
+### All blocks found are getting orphaned
+
+Some forknote coins have an issue with block height in RPC request, see: https://github.com/forknote/forknote-pool/issues/48
+
+To fix this issue you can set _config.blockUnlocker.fixBlockHeightRPC_ to _true_
