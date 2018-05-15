@@ -127,6 +127,7 @@ Module that monitors the submitted block maturities and manages rounds. Confirme
 | blockUnlocker.poolFee | The pool fee. |
 | blockUnlocker.devDonation | The developper donation. Thanks for supporting me! |
 | blockUnlocker.networkFee | The network/Governance fee (used by some coins like Loki). |
+| blockUnlocker.fixBlockHeightRPC | Some forknote coins have an issue with block height in RPC request, to fix you can enable this option. See: https://github.com/forknote/forknote-pool/issues/48 |
 
 ### Payment ID
 
