@@ -261,7 +261,7 @@ Prices settings for market and price charts.
 
 | Parameter | Details |
 | --------- | ------- |
-| prices.source | Prices source. Supported values: cryptonator, tradeogre. |
+| prices.source | Prices source (exchange). Supported values: cryptonator, altex, crex24, cryptopia, stocks.exchange, tradeogre |
 | prices.currency | The prices currency. |
 	    
 ### Charts data collectors
