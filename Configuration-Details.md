@@ -12,6 +12,7 @@ Copy the `config_examples/COIN.json` file of your choice to `config.json` then o
 | coinDifficultyTarget | Coin network time to mine one block, see DIFFICULTY_TARGET constant in DAEMON_CODE/src/cryptonote_config.h |
 | cnAlgorithm | Set Cryptonight algorithm. Supported values: cryptonight (default). cryptonight_light and cryptonight_heavy |
 | cnVariant | Set Cryptonight algorithm variant. Supported variants for "cryptonight": 0 (Original), 1 (Monero v7), 3 (Stellite). Supported variants for "cryptonight_light": 0 (Original), 1 (Aeon v7), 2 (IPBC). |
+| cnBlobType | Set Cryptonight BLOB type. Supported values: 0 (Default), 1 (Forknote v1), 2 (Forknote v2), 3 (Cryptonote v2 / Masari) |
 
 ### Logging Options
 
@@ -30,7 +31,7 @@ Copy the `config_examples/COIN.json` file of your choice to `config.json` then o
 | poolServer.enabled | Enable the pool server module. |
 | poolServer.clusterForks | Set to "auto" by default which will spawn one process/fork/worker for each CPU core in your system. Each of these workers will run a separate instance of your pool(s), and the kernel will load balance miners using these forks. Optionally, the 'forks' field can be a number for how many forks will be spawned. |
 | poolServer.address | Wallet address where block rewards go, and miner payments come from. |
-| poolServer.intAddressPrefix | This is the integrated address prefix used for miner login validation. If this value is unknown, try logging using a valid integrated address for current coin and the prefix will be shown in the error message. |
+| poolServer.intAddressPrefix | This is the integrated address prefix used for miner login validation. See CRYPTONOTE_PUBLIC_INTEGRATED_ADDRESS_BASE58_PREFIX constant in DAEMON_CODE/src/cryptonote_config and convert the hex value to a number using https://www.binaryhexconverter.com/hex-to-decimal-converter |
 | poolServer.blockRefreshInterval | Poll RPC daemons for new blocks every this many milliseconds. |
 | poolServer.minerTimeout | How many seconds until we consider a miner disconnected. |
 | poolServer.sslCert | The SSL certificate for SSL-enabled ports. |
