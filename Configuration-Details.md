@@ -31,7 +31,7 @@ Copy the `config_examples/COIN.json` file of your choice to `config.json` then o
 | poolServer.enabled | Enable the pool server module. |
 | poolServer.clusterForks | Set to "auto" by default which will spawn one process/fork/worker for each CPU core in your system. Each of these workers will run a separate instance of your pool(s), and the kernel will load balance miners using these forks. Optionally, the 'forks' field can be a number for how many forks will be spawned. |
 | poolServer.address | Wallet address where block rewards go, and miner payments come from. |
-| poolServer.intAddressPrefix | This is the integrated address prefix used for miner login validation. See CRYPTONOTE_PUBLIC_INTEGRATED_ADDRESS_BASE58_PREFIX constant in DAEMON_CODE/src/cryptonote_config and convert the hex value to a number using https://www.binaryhexconverter.com/hex-to-decimal-converter |
+| poolServer.intAddressPrefix | This is the integrated address prefix used for miner login validation. See INTEGRATED_ADDRESS_BASE58_PREFIX constant in DAEMON_CODE/src/cryptonote_config and convert the hex value to a number using https://www.binaryhexconverter.com/hex-to-decimal-converter |
 | poolServer.blockRefreshInterval | Poll RPC daemons for new blocks every this many milliseconds. |
 | poolServer.minerTimeout | How many seconds until we consider a miner disconnected. |
 | poolServer.sslCert | The SSL certificate for SSL-enabled ports. |
