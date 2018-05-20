@@ -3,6 +3,7 @@ List of cryptonote (Cryptonight) coins with their current Cryptonight algorithm 
 | Coin Name     | Coin Unit | Algorithm         | Variant         |                    |
 |---------------|-----------|-------------------|-----------------| ------------------ |
 | [Aeon](https://www.aeon.cash/) | AEON | Cryptonight Light| 1 (Aeon v7) | [Daemon](https://github.com/aeonix/aeon) | 
+| [Alloy](https://alloyproject.org/) | XAO |Cryptonight | 1 (Monero v7) | [Daemon](https://github.com/alloyproject) |
 | [BBS Coin](https://bbscoin.xyz/index.html) | BBS |Cryptonight | 1 (Monero v7) | [Daemon](https://github.com/bbscoin/bbscoin) |
 | [ByteCoin](https://bytecoin.org/) | BCN | Cryptonight | 0 (Original) | [Daemon](https://github.com/bcndev/bytecoin) |
 | [Croat](https://croat.cat/) | CROAT | Cryptonight | 1 (Monero V7) | [Daemon](https://github.com/croatproject/Croat) |
